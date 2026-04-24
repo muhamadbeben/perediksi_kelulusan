@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "958360168174",
+    "project_id": "pondok-pesantren-khoirul-huda",
+    "storage_bucket": "pondok-pesantren-khoirul-huda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958360168174:android:04adea590c4a96b7ef35ff",
+        "android_client_info": {
+          "package_name": "com.example.perediksi_kelulusan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoBO_vNoLCC8SMwWG1Kc49MepzMwfK8_o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
